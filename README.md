@@ -6,7 +6,7 @@ This is a script in js, that you can use to manipulate the github activity graph
 
 ### Steps to use
 
-1. create a new private repository in you github account.
+1. create a new private repository in your github account.
 2. clone the private repo in your local machine.
 3. make sure you have node.js installed in your computer.
 4. run `npm init -y` in the project repo.
